@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Command-Line Task Manager
 
 A simple, Pythonic Command-Line Task Manager using modular design and built-in standard libraries.
@@ -43,6 +42,3 @@ python main.py complete <Task ID>
 python main.py export
 python main.py export -f custom_file_name.csv
 ```
-=======
-# sb_task_mgr
->>>>>>> d82a6706a9d865eb333f9498e9e2cb4ab0b8ccba
